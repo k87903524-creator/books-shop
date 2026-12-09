@@ -1,0 +1,99 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "id": "BOOK001",
+      "title": "솔라쥬 아틀라스",
+      "subtitle": "세계 최고의 와인 아틀라스",
+      "author": "외국도서",
+      "price": 96800,
+      "publishDate": "2024-01-15",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK002",
+      "title": "카멜리아",
+      "subtitle": "감동과 성장의 드라마",
+      "author": "김도경",
+      "price": 14000,
+      "publishDate": "2024-02-20",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK003",
+      "title": "불편한 편의점",
+      "subtitle": "따뜻한 인연이 만들어가는 이야기",
+      "author": "김호연",
+      "price": 13200,
+      "publishDate": "2024-03-05",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK004",
+      "title": "달라구 분 배화점",
+      "subtitle": "백화점을 배경으로 펼쳐지는 사람들의 이야기",
+      "author": "이수현",
+      "price": 15800,
+      "publishDate": "2024-03-18",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK005",
+      "title": "파친코",
+      "subtitle": "네 세대에 걸친 한국인 이민 가족의 서사시",
+      "author": "이민진",
+      "price": 16200,
+      "publishDate": "2024-04-01",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK006",
+      "title": "조승",
+      "subtitle": "삶의 무게를 담은 시집",
+      "author": "박정대",
+      "price": 14000,
+      "publishDate": "2024-04-15",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK007",
+      "title": "트렌드 코리아 2026",
+      "subtitle": "서울대 소비트렌드분석센터의 대한민국 소비트렌드",
+      "author": "김난도",
+      "price": 10800,
+      "publishDate": "2024-05-01",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK008",
+      "title": "이영자",
+      "subtitle": "나를 찾아가는 여정",
+      "author": "이영자",
+      "price": 17600,
+      "publishDate": "2024-05-20",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK009",
+      "title": "아베이비 배남자",
+      "subtitle": "웃음과 감동이 함께하는 에세이",
+      "author": "박현욱",
+      "price": 16800,
+      "publishDate": "2024-06-10",
+      "imageUrl": ""
+    },
+    {
+      "id": "BOOK010",
+      "title": "지구 끝의 온실",
+      "subtitle": "멸종 이후의 세계를 살아가는 이들의 이야기",
+      "author": "김초엽",
+      "price": 14400,
+      "publishDate": "2024-06-25",
+      "imageUrl": ""
+    }
+  ],
+  "pageInfo": {
+    "nowPageNum": 0,
+    "totalRow": 120
+  }
+}
